@@ -1,0 +1,112 @@
+[
+  {
+    "id": "MENU-001",
+    "name": "Minato Signature Salmon Roll (8 pcs)",
+    "category": "Signature Rolls",
+    "price": 14.50,
+    "description": "Fresh Atlantic salmon, creamy avocado, cucumber, wrapped with seared salmon on top, drizzled with unagi glaze and spicy mayo.",
+    "emoji": "🍣",
+    "isAvailable": true,
+    "prepTimeMin": 8,
+    "recipeId": "REC-001"
+  },
+  {
+    "id": "MENU-002",
+    "name": "Spicy Maguro Tuna Roll (8 pcs)",
+    "category": "Signature Rolls",
+    "price": 15.00,
+    "description": "Diced yellowfin tuna tossed with spicy kewpie mayo, shichimi togarashi, cucumber, topped with crunchy tempura flakes.",
+    "emoji": "🌶️",
+    "isAvailable": true,
+    "prepTimeMin": 7,
+    "recipeId": "REC-002"
+  },
+  {
+    "id": "MENU-003",
+    "name": "Philadelphia Classic (8 pcs)",
+    "category": "Classic Rolls",
+    "price": 13.00,
+    "description": "Smoked salmon, Philadelphia cream cheese, Japanese cucumber, toasted sesame seeds.",
+    "emoji": "🧀",
+    "isAvailable": true,
+    "prepTimeMin": 6,
+    "recipeId": "REC-003"
+  },
+  {
+    "id": "MENU-004",
+    "name": "Dragon Unagi Roll (8 pcs)",
+    "category": "Specialty Rolls",
+    "price": 17.50,
+    "description": "BBQ eel and cucumber rolled inside, topped with thinly sliced avocado, unagi glaze, and tobiko caviar.",
+    "emoji": "🐉",
+    "isAvailable": true,
+    "prepTimeMin": 10,
+    "recipeId": "REC-004"
+  },
+  {
+    "id": "MENU-005",
+    "name": "Salmon Nigiri Trio (3 pcs)",
+    "category": "Nigiri & Sashimi",
+    "price": 8.50,
+    "description": "Classic raw salmon, aburi flamed salmon with unagi glaze, and salmon belly with yuzu kosho.",
+    "emoji": "🍣",
+    "isAvailable": true,
+    "prepTimeMin": 4,
+    "recipeId": "REC-005"
+  },
+  {
+    "id": "MENU-006",
+    "name": "Sashimi Deluxe Moriawase (12 pcs)",
+    "category": "Nigiri & Sashimi",
+    "price": 24.00,
+    "description": "6x Fresh Salmon sashimi, 6x Yellowfin Tuna sashimi served over shredded daikon and shiso leaf.",
+    "emoji": "🍱",
+    "isAvailable": true,
+    "prepTimeMin": 6,
+    "recipeId": "REC-006"
+  },
+  {
+    "id": "MENU-007",
+    "name": "Minato Omakase Platter (28 pcs)",
+    "category": "Sushi Sets & Platters",
+    "price": 42.00,
+    "description": "Chef's ultimate party platter: 8x Signature Salmon Roll, 8x Spicy Tuna, 4x Salmon Nigiri, 4x Tuna Nigiri, 4x Salmon Sashimi.",
+    "emoji": "🍱",
+    "isAvailable": true,
+    "prepTimeMin": 20,
+    "recipeId": "REC-007"
+  },
+  {
+    "id": "MENU-008",
+    "name": "Avocado Maki (6 pcs - Vegan)",
+    "category": "Classic Rolls",
+    "price": 6.50,
+    "description": "Simple and pure ripe avocado wrapped in seasoned sushi rice and crisp nori seaweed.",
+    "emoji": "🥑",
+    "isAvailable": true,
+    "prepTimeMin": 4,
+    "recipeId": "REC-008"
+  },
+  {
+    "id": "MENU-009",
+    "name": "Steamed Sea Salt Edamame",
+    "category": "Sides & Starters",
+    "price": 5.00,
+    "description": "Young soybeans in pod, steamed fresh and sprinkled with coarse Maldon sea salt flakes.",
+    "emoji": "🫛",
+    "isAvailable": true,
+    "prepTimeMin": 3,
+    "recipeId": "REC-009"
+  },
+  {
+    "id": "MENU-010",
+    "name": "Japanese Green Tea & Yuzu Soda",
+    "category": "Beverages",
+    "price": 3.50,
+    "description": "Chilled sparkling citrus soda infused with organic Japanese green tea.",
+    "emoji": "🍵",
+    "isAvailable": true,
+    "prepTimeMin": 1,
+    "recipeId": "REC-010"
+  }
+]

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MINATO SUSHI — All-in-one local management dashboard for your homemade sushi restaurant: stock, orders, clients, finance, recipes & delivery.">
+  <meta name="theme-color" content="#ff6b6b">
+  <title>MINATO SUSHI — Dashboard</title>
+  <link rel="icon" type="image/png" href="assets/logo-mark.png">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body class="theme-light">
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     APP SHELL
+     ═══════════════════════════════════════════════════════════════════════ -->
+<div class="app-shell">
+
+  <!-- ─── SIDEBAR (FILING CABINET) ────────────────────────────────────── -->
+  <aside class="app-sidebar" id="appSidebar">
+
+    <!-- Brand -->
+    <div class="sidebar-brand" onclick="App.navigate('home')">
+      <img src="assets/logo-mark.png" alt="Minato Logo" class="sidebar-brand-logo">
+      <div class="sidebar-brand-text">
+        <img src="assets/logo-wordmark.png" alt="MINATO SUSHI" class="sidebar-brand-wordmark" id="brandName">
+        <span class="sidebar-brand-sub">🥢 Kitchen Dashboard</span>
+      </div>
+    </div>
+
+    <!-- Collapse Toggle -->
+    <button class="sidebar-toggle no-print" id="sidebarToggle" title="Collapse Sidebar">‹</button>
+
+    <!-- Navigation Tree (Filing Cabinet) -->
+    <nav class="sidebar-nav">
+
+      <!-- Home -->
+      <div class="sidebar-section-title">Overview</div>
+      <div class="sidebar-item" data-module="home" onclick="App.navigate('home')">
+        <span class="sidebar-icon">🏠</span>
+        <span class="sidebar-label">Dashboard Home</span>
+      </div>
+
+      <!-- Master Roadmap & Guide -->
+      <div class="sidebar-item" data-module="roadmap" onclick="App.navigate('roadmap')">
+        <span class="sidebar-icon">🗺️</span>
+        <span class="sidebar-label">Master Roadmap & Guide</span>
+      </div>
+
+      <!-- Filing Cabinet -->
+      <div class="sidebar-item" data-module="dossier" onclick="App.navigate('dossier')">
+        <span class="sidebar-icon">🗄️</span>
+        <span class="sidebar-label">Filing Cabinet (Dossiers)</span>
+      </div>
+
+      <!-- Stock -->
+      <div class="sidebar-section-title">Operations</div>
+      <div class="sidebar-item has-children" data-module="stock">
+        <span class="sidebar-icon">📦</span>
+        <span class="sidebar-label">Stock</span>
+        <span class="sidebar-badge alert" id="badgeStock">0</span>
+        <span class="sidebar-chevron">›</span>
+      </div>
+      <div class="sidebar-children">
+        <div class="sidebar-item" data-module="stock" onclick="App.navigate('stock')">
+          <span class="sidebar-icon">🥬</span>
+          <span class="sidebar-label">All Ingredients</span>
+        </div>
+        <div class="sidebar-item" data-module="stock" onclick="App.navigate('stock')">
+          <span class="sidebar-icon">🐟</span>
+          <span class="sidebar-label">Fish & Seafood</span>
+        </div>
+        <div class="sidebar-item" data-module="stock" onclick="App.navigate('stock')">
+          <span class="sidebar-icon">🍚</span>
+          <span class="sidebar-label">Rice & Dry Goods</span>
+        </div>
+        <div class="sidebar-item" data-module="stock" onclick="App.navigate('stock')">
+          <span class="sidebar-icon">⚠️</span>
+          <span class="sidebar-label">Expiry & Waste</span>
+        </div>
+      </div>
+
+      <!-- Orders -->
+      <div class="sidebar-item has-children" data-module="orders">
+        <span class="sidebar-icon">📜</span>
+        <span class="sidebar-label">Orders</span>
+        <span class="sidebar-badge alert" id="badgeOrders">0</span>
+        <span class="sidebar-chevron">›</span>
+      </div>
+      <div class="sidebar-children">
+        <div class="sidebar-item" data-module="orders" onclick="OrdersModule.setFilter('TODAY');App.navigate('orders')">
+          <span class="sidebar-icon">⚡</span>
+          <span class="sidebar-label">Today</span>
+        </div>
+        <div class="sidebar-item" data-module="orders" onclick="OrdersModule.setFilter('IN_PROGRESS');App.navigate('orders')">
+          <span class="sidebar-icon">⏳</span>
+          <span class="sidebar-label">In Progress</span>
+        </div>
+        <div class="sidebar-item" data-module="orders" onclick="OrdersModule.setFilter('DELIVERED');App.navigate('orders')">
+          <span class="sidebar-icon">✅</span>
+          <span class="sidebar-label">Delivered</span>
+        </div>
+        <div class="sidebar-item" data-module="orders" onclick="OrdersModule.setFilter('CANCELLED');App.navigate('orders')">
+          <span class="sidebar-icon">❌</span>
+          <span class="sidebar-label">Cancelled</span>
+        </div>
+      </div>
+
+      <!-- Clients -->
+      <div class="sidebar-item has-children" data-module="clients">
+        <span class="sidebar-icon">👥</span>
+        <span class="sidebar-label">Clients</span>
+        <span class="sidebar-badge" id="badgeClients">0</span>
+        <span class="sidebar-chevron">›</span>
+      </div>
+      <div class="sidebar-children">
+        <div class="sidebar-item" data-module="clients" onclick="ClientsModule.setTag('VIP');App.navigate('clients')">
+          <span class="sidebar-icon">⭐</span>
+          <span class="sidebar-label">VIP Clients</span>
+        </div>
+        <div class="sidebar-item" data-module="clients" onclick="ClientsModule.setTag('Regular');App.navigate('clients')">
+          <span class="sidebar-icon">🔵</span>
+          <span class="sidebar-label">Regulars</span>
+        </div>
+        <div class="sidebar-item" data-module="clients" onclick="ClientsModule.setTag('New');App.navigate('clients')">
+          <span class="sidebar-icon">🌱</span>
+          <span class="sidebar-label">New Clients</span>
+        </div>
+      </div>
+
+      <!-- Finance -->
+      <div class="sidebar-section-title">Business</div>
+      <div class="sidebar-item has-children" data-module="finance">
+        <span class="sidebar-icon">💰</span>
+        <span class="sidebar-label">Finance</span>
+        <span class="sidebar-chevron">›</span>
+      </div>
+      <div class="sidebar-children">
+        <div class="sidebar-item" data-module="finance" onclick="App.navigate('finance')">
+          <span class="sidebar-icon">📈</span>
+          <span class="sidebar-label">Income</span>
+        </div>
+        <div class="sidebar-item" data-module="finance" onclick="App.navigate('finance')">
+          <span class="sidebar-icon">📉</span>
+          <span class="sidebar-label">Expenses</span>
+        </div>
+        <div class="sidebar-item" data-module="finance" onclick="App.navigate('finance')">
+          <span class="sidebar-icon">🎯</span>
+          <span class="sidebar-label">Budget Goals</span>
+        </div>
+      </div>
+
+      <!-- Menu & Recipes -->
+      <div class="sidebar-item has-children" data-module="menu">
+        <span class="sidebar-icon">🍱</span>
+        <span class="sidebar-label">Menu & Recipes</span>
+        <span class="sidebar-chevron">›</span>
+      </div>
+      <div class="sidebar-children">
+        <div class="sidebar-item" data-module="menu" onclick="App.navigate('menu')">
+          <span class="sidebar-icon">🍣</span>
+          <span class="sidebar-label">Sushi Items</span>
+        </div>
+        <div class="sidebar-item" data-module="recipes" onclick="App.navigate('recipes')">
+          <span class="sidebar-icon">📖</span>
+          <span class="sidebar-label">Recipes (BOM)</span>
+        </div>
+      </div>
+
+      <!-- Reports -->
+      <div class="sidebar-item" data-module="reports" onclick="App.navigate('reports')">
+        <span class="sidebar-icon">📊</span>
+        <span class="sidebar-label">Reports & Stats</span>
+      </div>
+
+      <!-- Notes -->
+      <div class="sidebar-section-title">Notes</div>
+      <div class="sidebar-item" data-module="notes" onclick="App.navigate('notes')">
+        <span class="sidebar-icon">📌</span>
+        <span class="sidebar-label">Notes & Docs</span>
+        <span class="sidebar-badge" id="badgeNotes">0</span>
+      </div>
+
+    </nav><!-- /sidebar-nav -->
+
+    <!-- Sidebar Footer -->
+    <div class="sidebar-footer">
+      <button class="sidebar-footer-btn" onclick="App.navigate('settings')">
+        <span>⚙️</span>
+        <span class="sidebar-label">Settings</span>
+      </button>
+      <button class="sidebar-footer-btn" onclick="Storage.createBackup(false)">
+        <span>📦</span>
+        <span class="sidebar-label">Backup Data</span>
+      </button>
+      <button class="sidebar-footer-btn" onclick="SettingsModule.toggleDark(!document.body.classList.contains('theme-dark'))" id="darkToggleBtn">
+        <span id="darkToggleIcon">🌙</span>
+        <span class="sidebar-label" id="darkToggleLabel">Dark Mode</span>
+      </button>
+    </div>
+
+  </aside><!-- /app-sidebar -->
+
+  <!-- ─── MAIN AREA ────────────────────────────────────────────────────── -->
+  <div class="app-main">
+
+    <!-- Top Bar -->
+    <header class="app-topbar no-print">
+
+      <!-- Breadcrumbs -->
+      <div class="topbar-breadcrumbs" id="breadcrumbs">
+        <span class="breadcrumb-current">MINATO SUSHI</span>
+      </div>
+
+      <!-- Live Auto-Save Status Pill -->
+      <div id="storageStatusIndicator" style="font-size:0.75rem;font-weight:600;padding:4px 10px;background:var(--bg-card);border:1px solid var(--border-light);border-radius:var(--radius-full);white-space:nowrap">
+        <span style="color:#10b981">🟢 Auto-Saved</span>
+      </div>
+
+      <!-- Global Search -->
+      <div class="topbar-search" style="position:relative">
+        <span class="topbar-search-icon">🔍</span>
+        <input
+          type="search"
+          id="globalSearchInput"
+          class="topbar-search-input"
+          placeholder="Search orders, clients, stock..."
+          autocomplete="off"
+        >
+        <!-- Search Results Dropdown -->
+        <div id="searchResults" class="hidden" style="
+          position:absolute;top:calc(100% + 8px);left:0;right:0;
+          background:var(--bg-card);border:1.5px solid var(--border-light);
+          border-radius:var(--radius-md);box-shadow:var(--shadow-xl);
+          z-index:300;overflow:hidden;max-height:360px;overflow-y:auto;">
+        </div>
+      </div>
+
+      <!-- Top Actions -->
+      <div class="topbar-actions">
+
+        <!-- Notifications Bell -->
+        <div style="position:relative">
+          <button class="topbar-icon-btn" id="notifBtn" title="Alerts & Notifications">
+            🔔
+            <span class="notif-dot" id="notifBadge" style="display:none"></span>
+          </button>
+          <!-- Notification Panel -->
+          <div class="notif-panel" id="notifPanel" onclick="event.stopPropagation()">
+            <div class="notif-panel-header">
+              <div class="notif-panel-title">🔔 Alerts</div>
+              <button class="notif-panel-clear" onclick="document.getElementById('notifPanel').classList.remove('open')">✕ Close</button>
+            </div>
+            <div class="notif-list" id="notifList"></div>
+          </div>
+        </div>
+
+        <!-- Quick New Order -->
+        <button class="topbar-icon-btn" title="New Order" onclick="OrdersModule.openNewOrder()">📜</button>
+
+        <!-- Profile Chip -->
+        <div class="profile-chip" onclick="App.navigate('settings')" title="Settings">
+          <div class="profile-avatar" id="profileAvatar">🍣</div>
+          <span class="profile-name" id="profileName">Chef Kenji</span>
+        </div>
+
+      </div>
+    </header><!-- /topbar -->
+
+    <!-- Module Content Area -->
+    <main class="app-content" id="moduleContent">
+      <div style="display:flex;align-items:center;justify-content:center;height:100%;flex-direction:column;gap:20px;color:var(--text-muted)">
+        <img src="assets/logo-mark.png" alt="Minato" style="width:72px;height:72px;object-fit:contain;animation:pulse 1.5s ease-in-out infinite;opacity:0.85">
+        <img src="assets/logo-wordmark.png" alt="MINATO SUSHI" style="height:28px;object-fit:contain;opacity:0.5">
+        <div class="spinner" style="margin-top:4px"></div>
+      </div>
+    </main>
+
+  </div><!-- /app-main -->
+
+</div><!-- /app-shell -->
+
+<!-- Toast Notifications Container -->
+<div class="toast-container no-print" id="toastContainer"></div>
+
+<!-- Floating Fast-Action Speed Dock (Ultra Simple / 1-Click Operations) -->
+<div class="floating-speed-dock no-print" id="speedDock">
+  <button class="floating-speed-btn primary" onclick="OrdersModule.openNewOrder()" title="Create New Order (Key: N)">
+    <span class="icon">⚡</span><span>+ New Order</span>
+  </button>
+  <button class="floating-speed-btn secondary" onclick="App.navigate('stock');setTimeout(()=>StockModule.openAddModal(),200)" title="Restock Inventory (Key: S)">
+    <span class="icon">📦</span><span>+ Restock</span>
+  </button>
+  <button class="floating-speed-btn secondary" onclick="App.navigate('finance');setTimeout(()=>FinanceModule.addExpense(),200)" title="Record Expense (Key: F)">
+    <span class="icon">💰</span><span>+ Expense</span>
+  </button>
+  <button class="floating-speed-btn secondary" onclick="App.navigate('roadmap')" title="Master System Roadmap (Key: R)">
+    <span class="icon">🗺️</span><span>Guide</span>
+  </button>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     JAVASCRIPT MODULES
+     ═══════════════════════════════════════════════════════════════════════ -->
+
+<!-- 1. Embedded Seed Data (guarantees instant zero-error offline boot) -->
+<script src="js/data-defaults.js"></script>
+
+<!-- 2. Core Modules -->
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/charts.js"></script>
+
+<!-- 3. Feature Modules -->
+<script src="js/roadmap.js"></script>
+<script src="js/dossier.js"></script>
+<script src="js/stock.js"></script>
+<script src="js/orders.js"></script>
+<script src="js/clients.js"></script>
+<script src="js/finance.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/notes.js"></script>
+<script src="js/reports.js"></script>
+<script src="js/settings.js"></script>
+
+<!-- 4. App Orchestrator -->
+<script src="js/app.js"></script>
+
+<!-- Sidebar badge updater -->
+<script>
+  function updateSidebarBadges() {
+    const stock = Storage.get('stock') || [];
+    const orders = Storage.get('orders') || [];
+    const clients = Storage.get('clients') || [];
+    const notes = Storage.get('notes') || [];
+
+    const lowCount = stock.filter(i => {
+      const q = i.quantity ?? 0;
+      return q <= 0 || q <= (i.minThreshold ?? 0);
+    }).length;
+
+    const pendingOrders = orders.filter(o => ['PENDING','PREPARING','OUT_FOR_DELIVERY'].includes(o.status)).length;
+
+    const bs = document.getElementById('badgeStock');
+    const bo = document.getElementById('badgeOrders');
+    const bc = document.getElementById('badgeClients');
+    const bn = document.getElementById('badgeNotes');
+
+    if (bs) { bs.textContent = lowCount; bs.style.display = lowCount > 0 ? 'flex' : 'none'; }
+    if (bo) { bo.textContent = pendingOrders; bo.style.display = pendingOrders > 0 ? 'flex' : 'none'; }
+    if (bc) { bc.textContent = clients.length; bc.style.display = clients.length > 0 ? 'flex' : 'none'; }
+    if (bn) { bn.textContent = notes.filter(n => n.isPinned).length || ''; bn.style.display = notes.filter(n => n.isPinned).length > 0 ? 'flex' : 'none'; }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    setTimeout(updateSidebarBadges, 600);
+    setInterval(updateSidebarBadges, 20000);
+  });
+</script>
+
+</body>
+</html>

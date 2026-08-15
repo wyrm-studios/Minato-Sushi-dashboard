@@ -1,0 +1,209 @@
+/* ==========================================================================
+   MINATO SUSHI — PRINT STYLES
+   ========================================================================== */
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #fff !important;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', Arial, sans-serif;
+  }
+
+  .app-sidebar, .app-topbar, .no-print,
+  .sidebar-toggle, .notification-btn, .quick-actions,
+  .pagination-controls, .table-actions, .btn-action,
+  .modal-overlay, .toast-container {
+    display: none !important;
+  }
+
+  .app-content {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Order Slip — A4 */
+  .print-slip {
+    width: 100%;
+    max-width: 794px;
+    margin: 0 auto;
+    padding: 32px;
+    font-size: 13px;
+    color: #111;
+    page-break-inside: avoid;
+  }
+
+  .print-slip-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #111;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+  }
+
+  .print-slip-logo {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 2px;
+  }
+
+  .print-slip-sub {
+    font-size: 11px;
+    color: #555;
+    margin-top: 2px;
+  }
+
+  .print-slip-order-num {
+    font-size: 28px;
+    font-weight: 900;
+    color: #e84855;
+    letter-spacing: 1px;
+  }
+
+  .print-slip-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    padding: 16px;
+  }
+
+  .print-slip-meta-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #777;
+  }
+
+  .print-slip-meta-value {
+    font-size: 13px;
+    font-weight: 600;
+    color: #111;
+    margin-top: 2px;
+  }
+
+  .print-slip-items {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+
+  .print-slip-items th {
+    border-bottom: 2px solid #111;
+    text-align: left;
+    padding: 8px 6px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #555;
+  }
+
+  .print-slip-items td {
+    border-bottom: 1px solid #e5e5e5;
+    padding: 10px 6px;
+    font-size: 13px;
+    vertical-align: top;
+  }
+
+  .print-slip-totals {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    border-top: 2px solid #111;
+    padding-top: 14px;
+    margin-bottom: 20px;
+  }
+
+  .print-totals-row {
+    display: flex;
+    gap: 24px;
+    justify-content: flex-end;
+    font-size: 13px;
+  }
+
+  .print-totals-row.total-final {
+    font-size: 18px;
+    font-weight: 900;
+    margin-top: 6px;
+    padding-top: 10px;
+    border-top: 2px dashed #111;
+  }
+
+  .print-totals-label {
+    color: #555;
+    min-width: 130px;
+    text-align: right;
+  }
+
+  .print-totals-value {
+    font-weight: 700;
+    min-width: 80px;
+    text-align: right;
+  }
+
+  .print-slip-stamp {
+    display: inline-block;
+    border: 3px solid #e84855;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #e84855;
+    transform: rotate(-5deg);
+    margin-top: 12px;
+  }
+
+  .print-slip-footer {
+    margin-top: 24px;
+    border-top: 1px dashed #ccc;
+    padding-top: 14px;
+    font-size: 11px;
+    color: #888;
+    text-align: center;
+  }
+
+  /* Thermal 80mm slip */
+  .print-thermal {
+    width: 302px;
+    margin: 0 auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+    padding: 8px;
+  }
+
+  .print-thermal .divider {
+    border-top: 1px dashed #666;
+    margin: 8px 0;
+  }
+
+  .print-thermal .centered {
+    text-align: center;
+  }
+
+  .print-thermal .right {
+    text-align: right;
+  }
+
+  .print-thermal .bold {
+    font-weight: 700;
+  }
+
+  .print-thermal .big {
+    font-size: 16px;
+    font-weight: 900;
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "ORD-2026-104",
+    "orderNumber": "#104",
+    "createdAt": "2026-08-15T16:30:00",
+    "clientId": "CLI-001",
+    "clientName": "Elena Rostova",
+    "clientPhone": "+1 (555) 234-8901",
+    "deliveryAddress": "742 Evergreen Terrace, Apt 4B",
+    "deliveryZone": "Downtown (Zone A)",
+    "status": "PREPARING",
+    "paymentMethod": "CARD_ONLINE",
+    "paymentStatus": "PAID",
+    "items": [
+      {
+        "menuId": "MENU-001",
+        "name": "Minato Signature Salmon Roll (8 pcs)",
+        "quantity": 2,
+        "unitPrice": 14.50,
+        "totalPrice": 29.00
+      },
+      {
+        "menuId": "MENU-009",
+        "name": "Steamed Sea Salt Edamame",
+        "quantity": 1,
+        "unitPrice": 5.00,
+        "totalPrice": 5.00
+      }
+    ],
+    "subtotal": 34.00,
+    "deliveryFee": 3.50,
+    "discount": 0.00,
+    "total": 37.50,
+    "notes": "Extra pickled ginger please! Intercom #4012.",
+    "estimatedDeliveryTime": "17:35",
+    "folderId": "orders-today"
+  },
+  {
+    "id": "ORD-2026-105",
+    "orderNumber": "#105",
+    "createdAt": "2026-08-15T16:45:00",
+    "clientId": "CLI-003",
+    "clientName": "Sophie Chen",
+    "clientPhone": "+1 (555) 432-1098",
+    "deliveryAddress": "88 Sakura Garden Way, House #3",
+    "deliveryZone": "East Suburbs (Zone C)",
+    "status": "OUT_FOR_DELIVERY",
+    "paymentMethod": "CASH_ON_DELIVERY",
+    "paymentStatus": "UNPAID",
+    "items": [
+      {
+        "menuId": "MENU-007",
+        "name": "Minato Omakase Platter (28 pcs)",
+        "quantity": 1,
+        "unitPrice": 42.00,
+        "totalPrice": 42.00
+      },
+      {
+        "menuId": "MENU-010",
+        "name": "Japanese Green Tea & Yuzu Soda",
+        "quantity": 2,
+        "unitPrice": 3.50,
+        "totalPrice": 7.00
+      }
+    ],
+    "subtotal": 49.00,
+    "deliveryFee": 5.00,
+    "discount": 4.00,
+    "total": 50.00,
+    "notes": "Family anniversary dinner. Bring change for $100 bill.",
+    "estimatedDeliveryTime": "17:40",
+    "folderId": "orders-in-progress"
+  },
+  {
+    "id": "ORD-2026-106",
+    "orderNumber": "#106",
+    "createdAt": "2026-08-15T17:05:00",
+    "clientId": "CLI-004",
+    "clientName": "David Miller",
+    "clientPhone": "+1 (555) 654-7890",
+    "deliveryAddress": "310 Harbor View St",
+    "deliveryZone": "Downtown (Zone A)",
+    "status": "PENDING",
+    "paymentMethod": "BANK_TRANSFER",
+    "paymentStatus": "PAID",
+    "items": [
+      {
+        "menuId": "MENU-002",
+        "name": "Spicy Maguro Tuna Roll (8 pcs)",
+        "quantity": 1,
+        "unitPrice": 15.00,
+        "totalPrice": 15.00
+      },
+      {
+        "menuId": "MENU-003",
+        "name": "Philadelphia Classic (8 pcs)",
+        "quantity": 1,
+        "unitPrice": 13.00,
+        "totalPrice": 13.00
+      }
+    ],
+    "subtotal": 28.00,
+    "deliveryFee": 3.50,
+    "discount": 0.00,
+    "total": 31.50,
+    "notes": "Call 5 mins before arrival to meet at lobby.",
+    "estimatedDeliveryTime": "18:00",
+    "folderId": "orders-today"
+  },
+  {
+    "id": "ORD-2026-101",
+    "orderNumber": "#101",
+    "createdAt": "2026-08-15T12:15:00",
+    "deliveredAt": "2026-08-15T13:02:00",
+    "clientId": "CLI-002",
+    "clientName": "Marcus Vance",
+    "clientPhone": "+1 (555) 876-5432",
+    "deliveryAddress": "1208 Pine Crest Blvd, Suite 200",
+    "deliveryZone": "North Hills (Zone B)",
+    "status": "DELIVERED",
+    "paymentMethod": "CARD_ONLINE",
+    "paymentStatus": "PAID",
+    "items": [
+      {
+        "menuId": "MENU-001",
+        "name": "Minato Signature Salmon Roll (8 pcs)",
+        "quantity": 1,
+        "unitPrice": 14.50,
+        "totalPrice": 14.50
+      },
+      {
+        "menuId": "MENU-005",
+        "name": "Salmon Nigiri Trio (3 pcs)",
+        "quantity": 2,
+        "unitPrice": 8.50,
+        "totalPrice": 17.00
+      }
+    ],
+    "subtotal": 31.50,
+    "deliveryFee": 4.00,
+    "discount": 0.00,
+    "total": 35.50,
+    "notes": "NO WASABI! Delivered to reception.",
+    "estimatedDeliveryTime": "13:00",
+    "folderId": "orders-delivered"
+  },
+  {
+    "id": "ORD-2026-098",
+    "orderNumber": "#098",
+    "createdAt": "2026-08-14T19:10:00",
+    "deliveredAt": "2026-08-14T19:55:00",
+    "clientId": "CLI-005",
+    "clientName": "Amina & Tariq Al-Mansoor",
+    "clientPhone": "+1 (555) 901-2345",
+    "deliveryAddress": "55 Magnolia Avenue",
+    "deliveryZone": "North Hills (Zone B)",
+    "status": "DELIVERED",
+    "paymentMethod": "CASH_ON_DELIVERY",
+    "paymentStatus": "PAID",
+    "items": [
+      {
+        "menuId": "MENU-006",
+        "name": "Sashimi Deluxe Moriawase (12 pcs)",
+        "quantity": 2,
+        "unitPrice": 24.00,
+        "totalPrice": 48.00
+      },
+      {
+        "menuId": "MENU-008",
+        "name": "Avocado Maki (6 pcs - Vegan)",
+        "quantity": 2,
+        "unitPrice": 6.50,
+        "totalPrice": 13.00
+      }
+    ],
+    "subtotal": 61.00,
+    "deliveryFee": 4.00,
+    "discount": 0.00,
+    "total": 65.00,
+    "notes": "No eel glaze. Delivered warm greetings.",
+    "estimatedDeliveryTime": "19:50",
+    "folderId": "orders-delivered"
+  }
+]

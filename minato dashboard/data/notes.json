@@ -1,0 +1,38 @@
+[
+  {
+    "id": "NOTE-001",
+    "title": "🥢 Perfect Sushi Rice Ratio (Summer)",
+    "content": "For 1kg raw Koshihikari rice: wash 4 times until water is clear. Let soak 20 mins in summer. Cook with 1.1L purified water. Dressing: 160ml Sushizu vinegar folded gently with wooden hangiri while fanning until shiny.",
+    "color": "yellow",
+    "isPinned": true,
+    "category": "Recipes & Prep",
+    "updatedAt": "2026-08-15T10:00:00"
+  },
+  {
+    "id": "NOTE-002",
+    "title": "🐟 Fish Quality Check & Temperature",
+    "content": "Always check core temperature on morning salmon arrival (must be <= 3°C). Filet immediately, remove pin bones with stainless tweezers, cure skin with sea salt for 12 mins before cold storing in vacuum drawer.",
+    "color": "salmon",
+    "isPinned": true,
+    "category": "Quality & Hygiene",
+    "updatedAt": "2026-08-14T08:30:00"
+  },
+  {
+    "id": "NOTE-003",
+    "title": "🛵 Weekend Delivery Route Optimization",
+    "content": "Zone A (Downtown) orders can be batched together in 25-minute windows. For Zone C (East Suburbs), require minimum $40 order or add $5 zone surcharge.",
+    "color": "blue",
+    "isPinned": false,
+    "category": "Logistics",
+    "updatedAt": "2026-08-13T14:15:00"
+  },
+  {
+    "id": "NOTE-004",
+    "title": "📦 Supplier Contacts & Cut-off Times",
+    "content": "Nordic Seafood: Call Ken before 21:00 for next morning 07:30 delivery (Tel: 555-0192). EcoPack Supplies: Orders take 48h to ship.",
+    "color": "green",
+    "isPinned": false,
+    "category": "Suppliers",
+    "updatedAt": "2026-08-12T16:40:00"
+  }
+]

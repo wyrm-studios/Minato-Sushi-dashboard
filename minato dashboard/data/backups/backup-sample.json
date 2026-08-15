@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-08-15T12:00:00Z",
+  "version": "1.0.0",
+  "appName": "MINATO SUSHI",
+  "data": {
+    "stock": "sample",
+    "menu": "sample",
+    "recipes": "sample",
+    "orders": "sample",
+    "clients": "sample",
+    "finance": "sample",
+    "notes": "sample",
+    "settings": "sample"
+  }
+}

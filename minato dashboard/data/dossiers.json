@@ -1,0 +1,111 @@
+{
+  "root": {
+    "id": "root",
+    "name": "MINATO SUSHI",
+    "icon": "🍱",
+    "type": "cabinet",
+    "children": [
+      {
+        "id": "dossier-stock",
+        "name": "STOCK",
+        "icon": "📦",
+        "type": "folder",
+        "moduleTarget": "stock",
+        "children": [
+          {
+            "id": "stock-ingredients",
+            "name": "Ingredients",
+            "icon": "🥬",
+            "type": "folder",
+            "moduleTarget": "stock",
+            "filterCategory": "all",
+            "children": [
+              { "id": "stock-fish", "name": "Fish & Seafood", "icon": "🐟", "type": "folder", "moduleTarget": "stock", "filterCategory": "Fish & Seafood" },
+              { "id": "stock-rice", "name": "Rice & Dry Goods", "icon": "🍚", "type": "folder", "moduleTarget": "stock", "filterCategory": "Rice & Dry Goods" },
+              { "id": "stock-veg", "name": "Vegetables & Fruits", "icon": "🥑", "type": "folder", "moduleTarget": "stock", "filterCategory": "Vegetables & Fruits" },
+              { "id": "stock-sauces", "name": "Sauces & Seasonings", "icon": "🥢", "type": "folder", "moduleTarget": "stock", "filterCategory": "Sauces & Seasonings" },
+              { "id": "stock-packaging", "name": "Packaging", "icon": "📦", "type": "folder", "moduleTarget": "stock", "filterCategory": "Packaging" }
+            ]
+          },
+          { "id": "stock-suppliers", "name": "Suppliers", "icon": "🏭", "type": "folder", "moduleTarget": "stock", "viewMode": "suppliers" },
+          { "id": "stock-restocks", "name": "Purchases & Restocks", "icon": "🛒", "type": "folder", "moduleTarget": "stock", "viewMode": "restocks" },
+          { "id": "stock-expiry", "name": "Expiry & Waste", "icon": "⚠️", "type": "folder", "moduleTarget": "stock", "viewMode": "expiry" },
+          { "id": "stock-snapshots", "name": "Inventory Snapshots", "icon": "📋", "type": "folder", "moduleTarget": "stock", "viewMode": "snapshots" }
+        ]
+      },
+      {
+        "id": "dossier-orders",
+        "name": "ORDERS",
+        "icon": "📜",
+        "type": "folder",
+        "moduleTarget": "orders",
+        "children": [
+          { "id": "orders-today", "name": "Today", "icon": "⚡", "type": "folder", "moduleTarget": "orders", "filterStatus": "TODAY" },
+          { "id": "orders-in-progress", "name": "In Progress (Pending / Prep / Out)", "icon": "⏳", "type": "folder", "moduleTarget": "orders", "filterStatus": "IN_PROGRESS" },
+          {
+            "id": "orders-delivered",
+            "name": "Delivered",
+            "icon": "✅",
+            "type": "folder",
+            "moduleTarget": "orders",
+            "filterStatus": "DELIVERED",
+            "children": [
+              { "id": "orders-archive-2026-08", "name": "August 2026", "icon": "📁", "type": "folder", "moduleTarget": "orders", "filterMonth": "2026-08" },
+              { "id": "orders-archive-2026-07", "name": "July 2026", "icon": "📁", "type": "folder", "moduleTarget": "orders", "filterMonth": "2026-07" }
+            ]
+          },
+          { "id": "orders-cancelled", "name": "Cancelled & Refunds", "icon": "❌", "type": "folder", "moduleTarget": "orders", "filterStatus": "CANCELLED" },
+          { "id": "orders-slips", "name": "Printable Slips", "icon": "🖨️", "type": "folder", "moduleTarget": "orders", "viewMode": "slips" }
+        ]
+      },
+      {
+        "id": "dossier-clients",
+        "name": "CLIENTS",
+        "icon": "👥",
+        "type": "folder",
+        "moduleTarget": "clients",
+        "children": [
+          { "id": "clients-regulars", "name": "Regulars", "icon": "⭐", "type": "folder", "moduleTarget": "clients", "filterTag": "Regular" },
+          { "id": "clients-new", "name": "New Clients", "icon": "🌱", "type": "folder", "moduleTarget": "clients", "filterTag": "New" },
+          { "id": "clients-notes", "name": "Client Notes & Prefs", "icon": "📝", "type": "folder", "moduleTarget": "clients", "viewMode": "notes" }
+        ]
+      },
+      {
+        "id": "dossier-finance",
+        "name": "FINANCE",
+        "icon": "💰",
+        "type": "folder",
+        "moduleTarget": "finance",
+        "children": [
+          { "id": "finance-income", "name": "Income", "icon": "📈", "type": "folder", "moduleTarget": "finance", "filterType": "INCOME" },
+          { "id": "finance-expenses", "name": "Expenses", "icon": "📉", "type": "folder", "moduleTarget": "finance", "filterType": "EXPENSE" },
+          { "id": "finance-reports", "name": "Monthly Reports", "icon": "📊", "type": "folder", "moduleTarget": "reports" },
+          { "id": "finance-budget", "name": "Budget Goals", "icon": "🎯", "type": "folder", "moduleTarget": "finance", "viewMode": "budget" }
+        ]
+      },
+      {
+        "id": "dossier-menu",
+        "name": "MENU & RECIPES",
+        "icon": "🍱",
+        "type": "folder",
+        "moduleTarget": "menu",
+        "children": [
+          { "id": "menu-sushi-items", "name": "Sushi Items", "icon": "🍣", "type": "folder", "moduleTarget": "menu" },
+          { "id": "menu-recipes", "name": "Recipes (BOM)", "icon": "📖", "type": "folder", "moduleTarget": "recipes" }
+        ]
+      },
+      {
+        "id": "dossier-notes",
+        "name": "NOTES & DOCS",
+        "icon": "📌",
+        "type": "folder",
+        "moduleTarget": "notes",
+        "children": [
+          { "id": "notes-recipes-prep", "name": "Recipes & Prep Notes", "icon": "🥢", "type": "folder", "moduleTarget": "notes", "filterCategory": "Recipes & Prep" },
+          { "id": "notes-quality", "name": "Quality & Hygiene", "icon": "🧼", "type": "folder", "moduleTarget": "notes", "filterCategory": "Quality & Hygiene" },
+          { "id": "notes-logistics", "name": "Logistics & Delivery", "icon": "🛵", "type": "folder", "moduleTarget": "notes", "filterCategory": "Logistics" }
+        ]
+      }
+    ]
+  }
+}

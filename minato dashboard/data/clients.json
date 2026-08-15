@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CLI-001",
+    "name": "Elena Rostova",
+    "phone": "+1 (555) 234-8901",
+    "address": "742 Evergreen Terrace, Apt 4B",
+    "zone": "Downtown (Zone A)",
+    "tags": ["VIP", "Regular"],
+    "totalSpent": 348.50,
+    "ordersCount": 9,
+    "lastOrderDate": "2026-08-15",
+    "notes": "Loves extra pickled ginger. Gate intercom code #4012. Extra crispy tempura flakes."
+  },
+  {
+    "id": "CLI-002",
+    "name": "Marcus Vance",
+    "phone": "+1 (555) 876-5432",
+    "address": "1208 Pine Crest Blvd, Suite 200",
+    "zone": "North Hills (Zone B)",
+    "tags": ["Regular"],
+    "totalSpent": 215.00,
+    "ordersCount": 5,
+    "lastOrderDate": "2026-08-14",
+    "notes": "NO WASABI EVER (mild allergy). Prefers delivery left at reception desk."
+  },
+  {
+    "id": "CLI-003",
+    "name": "Sophie Chen",
+    "phone": "+1 (555) 432-1098",
+    "address": "88 Sakura Garden Way, House #3",
+    "zone": "East Suburbs (Zone C)",
+    "tags": ["VIP"],
+    "totalSpent": 580.00,
+    "ordersCount": 12,
+    "lastOrderDate": "2026-08-15",
+    "notes": "Always orders Omakase platters for family dinner. Always tip cash."
+  },
+  {
+    "id": "CLI-004",
+    "name": "David Miller",
+    "phone": "+1 (555) 654-7890",
+    "address": "310 Harbor View St",
+    "zone": "Downtown (Zone A)",
+    "tags": ["New"],
+    "totalSpent": 32.50,
+    "ordersCount": 1,
+    "lastOrderDate": "2026-08-15",
+    "notes": "Call 5 minutes before arrival so he can come down to lobby."
+  },
+  {
+    "id": "CLI-005",
+    "name": "Amina & Tariq Al-Mansoor",
+    "phone": "+1 (555) 901-2345",
+    "address": "55 Magnolia Avenue",
+    "zone": "North Hills (Zone B)",
+    "tags": ["Regular"],
+    "totalSpent": 182.00,
+    "ordersCount": 4,
+    "lastOrderDate": "2026-08-12",
+    "notes": "Halal seafood only (no unagi eel/mirin if possible). Very polite."
+  }
+]

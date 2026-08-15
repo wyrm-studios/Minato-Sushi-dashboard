@@ -1,0 +1,122 @@
+{
+  "transactions": [
+    {
+      "id": "TX-001",
+      "date": "2026-08-15",
+      "type": "INCOME",
+      "category": "Sales & Deliveries",
+      "amount": 239.00,
+      "description": "Daily Sushi Sales (Orders #101, #104, #105, #106)",
+      "paymentMethod": "Mixed (Card/Cash)",
+      "referenceId": "DAY-2026-08-15"
+    },
+    {
+      "id": "TX-002",
+      "date": "2026-08-15",
+      "type": "EXPENSE",
+      "category": "Suppliers & Fish",
+      "amount": 117.60,
+      "description": "Nordic Seafood Express - 4.8kg Atlantic Salmon Restock",
+      "supplier": "Nordic Seafood Express",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "TX-003",
+      "date": "2026-08-14",
+      "type": "INCOME",
+      "category": "Sales & Deliveries",
+      "amount": 340.50,
+      "description": "Daily Sushi Sales (6 Completed Orders)",
+      "paymentMethod": "Mixed (Card/Cash)",
+      "referenceId": "DAY-2026-08-14"
+    },
+    {
+      "id": "TX-004",
+      "date": "2026-08-14",
+      "type": "EXPENSE",
+      "category": "Packaging",
+      "amount": 65.00,
+      "description": "EcoPack Supplies - 100x Large Boxes + 200 Chopsticks",
+      "supplier": "EcoPack Supplies",
+      "paymentMethod": "Bank Transfer"
+    },
+    {
+      "id": "TX-005",
+      "date": "2026-08-13",
+      "type": "INCOME",
+      "category": "Sales & Deliveries",
+      "amount": 285.00,
+      "description": "Daily Sushi Sales",
+      "paymentMethod": "Card Online",
+      "referenceId": "DAY-2026-08-13"
+    },
+    {
+      "id": "TX-006",
+      "date": "2026-08-12",
+      "type": "EXPENSE",
+      "category": "Delivery & Fuel",
+      "amount": 42.00,
+      "description": "Scooter Fuel & Delivery Bag Sanitizer",
+      "supplier": "Shell Gas Station",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "TX-007",
+      "date": "2026-08-11",
+      "type": "EXPENSE",
+      "category": "Utilities & Kitchen",
+      "amount": 85.00,
+      "description": "Monthly Commercial Rice Cooker Maintenance & Water Filter Cartridges",
+      "supplier": "Kitchen Pro Tech",
+      "paymentMethod": "Direct Debit"
+    },
+    {
+      "id": "TX-008",
+      "date": "2026-08-10",
+      "type": "INCOME",
+      "category": "Sales & Deliveries",
+      "amount": 410.00,
+      "description": "Weekend Catering Order (Party Platter Set)",
+      "paymentMethod": "Bank Transfer",
+      "referenceId": "CAT-2026-08-10"
+    }
+  ],
+  "budgetGoals": [
+    {
+      "id": "BG-001",
+      "title": "August Monthly Revenue Target",
+      "targetAmount": 7500.00,
+      "currentAmount": 4850.00,
+      "category": "Revenue",
+      "period": "August 2026",
+      "color": "salmon"
+    },
+    {
+      "id": "BG-002",
+      "title": "Raw Fish & Seafood Cost Cap (Max 32%)",
+      "targetAmount": 2400.00,
+      "currentAmount": 1390.00,
+      "category": "Suppliers & Fish",
+      "period": "August 2026",
+      "color": "wasabi"
+    },
+    {
+      "id": "BG-003",
+      "title": "Packaging & Eco Supplies Budget",
+      "targetAmount": 450.00,
+      "currentAmount": 210.00,
+      "category": "Packaging",
+      "period": "August 2026",
+      "color": "gold"
+    },
+    {
+      "id": "BG-004",
+      "title": "Delivery & Fuel Expense Cap",
+      "targetAmount": 300.00,
+      "currentAmount": 145.00,
+      "category": "Delivery & Fuel",
+      "period": "August 2026",
+      "color": "blue"
+    }
+  ]
+}

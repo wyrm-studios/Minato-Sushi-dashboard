@@ -1,0 +1,76 @@
+{
+  "business": {
+    "name": "MINATO SUSHI",
+    "tagline": "Handcrafted Homemade Sushi & Express Delivery",
+    "owner": "Kenji Sato",
+    "phone": "+1 (555) 787-4460",
+    "address": "Kitchen Studio #14, 100 Artisan Way",
+    "currency": "$",
+    "currencyPosition": "before",
+    "taxRate": 0.0,
+    "defaultDeliveryFee": 3.50,
+    "freeDeliveryThreshold": 50.00
+  },
+  "deliveryZones": [
+    { "id": "ZONE-A", "name": "Downtown (Zone A)", "fee": 3.50, "estimatedMin": 25 },
+    { "id": "ZONE-B", "name": "North Hills (Zone B)", "fee": 4.00, "estimatedMin": 35 },
+    { "id": "ZONE-C", "name": "East Suburbs (Zone C)", "fee": 5.00, "estimatedMin": 45 },
+    { "id": "ZONE-D", "name": "Pickup at Kitchen", "fee": 0.00, "estimatedMin": 15 }
+  ],
+  "storage": {
+    "mode": "auto-file",
+    "folderConnected": false,
+    "lastSaved": "2026-08-15T17:15:00",
+    "autoBackupIntervalHours": 12,
+    "backupKeepCount": 10
+  },
+  "appearance": {
+    "theme": "light",
+    "accentColor": "#FF6B6B",
+    "wasabiColor": "#2EC4B6",
+    "goldColor": "#F6AD55",
+    "compactSidebar": false,
+    "soundAlerts": true
+  },
+  "customColumns": {
+    "stock": [
+      { "id": "col_location", "label": "Storage Location", "enabled": true, "type": "text" },
+      { "id": "col_batch", "label": "Batch Code", "enabled": false, "type": "text" }
+    ],
+    "orders": [
+      { "id": "col_payment_ref", "label": "Payment Ref", "enabled": true, "type": "text" },
+      { "id": "col_prep_priority", "label": "Rush Priority", "enabled": true, "type": "badge" }
+    ],
+    "clients": [
+      { "id": "col_allergies", "label": "Allergy Alert", "enabled": true, "type": "text" }
+    ]
+  },
+  "categories": {
+    "stock": [
+      "Fish & Seafood",
+      "Rice & Dry Goods",
+      "Vegetables & Fruits",
+      "Sauces & Seasonings",
+      "Dairy & Extras",
+      "Packaging"
+    ],
+    "menu": [
+      "Signature Rolls",
+      "Classic Rolls",
+      "Specialty Rolls",
+      "Nigiri & Sashimi",
+      "Sushi Sets & Platters",
+      "Sides & Starters",
+      "Beverages"
+    ],
+    "expenses": [
+      "Suppliers & Fish",
+      "Packaging",
+      "Delivery & Fuel",
+      "Utilities & Kitchen",
+      "Marketing",
+      "Equipment",
+      "Other"
+    ]
+  }
+}

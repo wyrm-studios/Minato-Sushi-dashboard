@@ -1,0 +1,137 @@
+[
+  {
+    "id": "REC-001",
+    "menuItemId": "MENU-001",
+    "name": "Minato Signature Salmon Roll Recipe",
+    "ingredients": [
+      { "stockId": "STK-001", "name": "Fresh Atlantic Salmon", "quantity": 0.12, "unit": "kg" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.14, "unit": "kg" },
+      { "stockId": "STK-006", "name": "Gold Grade Yaki Nori", "quantity": 0.02, "unit": "packs" },
+      { "stockId": "STK-007", "name": "Hass Avocado", "quantity": 0.33, "unit": "pcs" },
+      { "stockId": "STK-008", "name": "Japanese Cucumber", "quantity": 0.25, "unit": "pcs" },
+      { "stockId": "STK-011", "name": "Spicy Mayo", "quantity": 0.02, "unit": "bottles" },
+      { "stockId": "STK-012", "name": "Unagi Glaze", "quantity": 0.015, "unit": "L" },
+      { "stockId": "STK-016", "name": "Eco Craft Medium Box", "quantity": 1, "unit": "pcs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" },
+      { "stockId": "STK-018", "name": "Soy Sauce Dropper", "quantity": 1, "unit": "pcs" }
+    ],
+    "prepNotes": "Layer fresh salmon inside and thin cut salmon on outside. Torch for 3 seconds before slicing into 8 pieces."
+  },
+  {
+    "id": "REC-002",
+    "menuItemId": "MENU-002",
+    "name": "Spicy Maguro Tuna Roll Recipe",
+    "ingredients": [
+      { "stockId": "STK-002", "name": "Yellowfin Tuna Loin", "quantity": 0.11, "unit": "kg" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.14, "unit": "kg" },
+      { "stockId": "STK-006", "name": "Gold Grade Yaki Nori", "quantity": 0.02, "unit": "packs" },
+      { "stockId": "STK-008", "name": "Japanese Cucumber", "quantity": 0.25, "unit": "pcs" },
+      { "stockId": "STK-011", "name": "Spicy Mayo", "quantity": 0.03, "unit": "bottles" },
+      { "stockId": "STK-016", "name": "Eco Craft Medium Box", "quantity": 1, "unit": "pcs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" }
+    ],
+    "prepNotes": "Dice tuna finely into 4mm cubes, fold gently with spicy kewpie mayo."
+  },
+  {
+    "id": "REC-003",
+    "menuItemId": "MENU-003",
+    "name": "Philadelphia Classic Recipe",
+    "ingredients": [
+      { "stockId": "STK-001", "name": "Fresh Atlantic Salmon", "quantity": 0.09, "unit": "kg" },
+      { "stockId": "STK-009", "name": "Philadelphia Cream Cheese", "quantity": 0.04, "unit": "kg" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.13, "unit": "kg" },
+      { "stockId": "STK-006", "name": "Gold Grade Yaki Nori", "quantity": 0.02, "unit": "packs" },
+      { "stockId": "STK-008", "name": "Japanese Cucumber", "quantity": 0.25, "unit": "pcs" },
+      { "stockId": "STK-016", "name": "Eco Craft Medium Box", "quantity": 1, "unit": "pcs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" }
+    ],
+    "prepNotes": "Ensure cream cheese is chilled and sliced into uniform baton shapes."
+  },
+  {
+    "id": "REC-004",
+    "menuItemId": "MENU-004",
+    "name": "Dragon Unagi Roll Recipe",
+    "ingredients": [
+      { "stockId": "STK-004", "name": "Smoked Unagi Fillet", "quantity": 0.09, "unit": "kg" },
+      { "stockId": "STK-007", "name": "Hass Avocado", "quantity": 0.5, "unit": "pcs" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.14, "unit": "kg" },
+      { "stockId": "STK-006", "name": "Gold Grade Yaki Nori", "quantity": 0.02, "unit": "packs" },
+      { "stockId": "STK-008", "name": "Japanese Cucumber", "quantity": 0.25, "unit": "pcs" },
+      { "stockId": "STK-012", "name": "Unagi Glaze", "quantity": 0.02, "unit": "L" },
+      { "stockId": "STK-014", "name": "Orange Tobiko", "quantity": 0.015, "unit": "kg" },
+      { "stockId": "STK-016", "name": "Eco Craft Medium Box", "quantity": 1, "unit": "pcs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" }
+    ],
+    "prepNotes": "Warm unagi gently before rolling. Fan sliced avocado over top in dragon scale pattern."
+  },
+  {
+    "id": "REC-005",
+    "menuItemId": "MENU-005",
+    "name": "Salmon Nigiri Trio Recipe",
+    "ingredients": [
+      { "stockId": "STK-001", "name": "Fresh Atlantic Salmon", "quantity": 0.075, "unit": "kg" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.06, "unit": "kg" },
+      { "stockId": "STK-010", "name": "Wasabi Paste", "quantity": 0.01, "unit": "tubes" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" }
+    ],
+    "prepNotes": "Hand mould three 20g rice shari pillows. Dab wasabi on fish underside."
+  },
+  {
+    "id": "REC-006",
+    "menuItemId": "MENU-006",
+    "name": "Sashimi Deluxe Moriawase Recipe",
+    "ingredients": [
+      { "stockId": "STK-001", "name": "Fresh Atlantic Salmon", "quantity": 0.14, "unit": "kg" },
+      { "stockId": "STK-002", "name": "Yellowfin Tuna Loin", "quantity": 0.14, "unit": "kg" },
+      { "stockId": "STK-010", "name": "Wasabi Paste", "quantity": 0.02, "unit": "tubes" },
+      { "stockId": "STK-016", "name": "Eco Craft Medium Box", "quantity": 1, "unit": "pcs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" }
+    ],
+    "prepNotes": "Angle cut 8mm thick uniform slices. Serve with lemon wheel and wasabi quenelle."
+  },
+  {
+    "id": "REC-007",
+    "menuItemId": "MENU-007",
+    "name": "Minato Omakase Platter (28 pcs) Recipe",
+    "ingredients": [
+      { "stockId": "STK-001", "name": "Fresh Atlantic Salmon", "quantity": 0.32, "unit": "kg" },
+      { "stockId": "STK-002", "name": "Yellowfin Tuna Loin", "quantity": 0.22, "unit": "kg" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.45, "unit": "kg" },
+      { "stockId": "STK-006", "name": "Gold Grade Yaki Nori", "quantity": 0.05, "unit": "packs" },
+      { "stockId": "STK-007", "name": "Hass Avocado", "quantity": 0.66, "unit": "pcs" },
+      { "stockId": "STK-008", "name": "Japanese Cucumber", "quantity": 0.5, "unit": "pcs" },
+      { "stockId": "STK-015", "name": "Eco Craft Large Box", "quantity": 1, "unit": "pcs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 2, "unit": "pairs" },
+      { "stockId": "STK-018", "name": "Soy Sauce Dropper", "quantity": 2, "unit": "pcs" }
+    ],
+    "prepNotes": "Arranged aesthetically in circular presentation in large biodegradable party platter box."
+  },
+  {
+    "id": "REC-008",
+    "menuItemId": "MENU-008",
+    "name": "Avocado Maki Recipe",
+    "ingredients": [
+      { "stockId": "STK-007", "name": "Hass Avocado", "quantity": 0.5, "unit": "pcs" },
+      { "stockId": "STK-005", "name": "Koshihikari Sushi Rice", "quantity": 0.10, "unit": "kg" },
+      { "stockId": "STK-006", "name": "Gold Grade Yaki Nori", "quantity": 0.01, "unit": "packs" },
+      { "stockId": "STK-017", "name": "Bamboo Chopsticks", "quantity": 1, "unit": "pairs" }
+    ],
+    "prepNotes": "Hosomaki small roll, tight roll with half nori sheet."
+  },
+  {
+    "id": "REC-009",
+    "menuItemId": "MENU-009",
+    "name": "Steamed Edamame Recipe",
+    "ingredients": [
+      { "stockId": "STK-016", "name": "Eco Craft Medium Box", "quantity": 1, "unit": "pcs" }
+    ],
+    "prepNotes": "Steam 4 minutes at 100°C. Toss with coarse Maldon sea salt."
+  },
+  {
+    "id": "REC-010",
+    "menuItemId": "MENU-010",
+    "name": "Green Tea & Yuzu Soda Recipe",
+    "ingredients": [],
+    "prepNotes": "Serve chilled from beverage cooler."
+  }
+]
